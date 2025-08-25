@@ -1,0 +1,10 @@
+{
+  "js/wms_three_pl.bundle.js": [
+    "public/js/wms_three_pl.bundle.js"
+  ],
+  "css/wms_three_pl.bundle.css": [
+    "public/css/wms_three_pl.bundle.css"
+  ]
+}
+
+
